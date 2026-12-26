@@ -4,7 +4,7 @@ Signed threat-indicator feed for the owner's personal Quantum Shield
 Android app (private, non-commercial use on his own devices only).
 
 `feed.txt` is an ECDSA P-256 signed envelope (QS-INDICATOR-FEED-2)
-built from abuse.ch URLhaus domains and MalwareBazaar APK SHA-256
+built from abuse.ch URLhaus and ThreatFox domains and MalwareBazaar APK SHA-256
 hashes. It is regenerated every few days with a rising sequence
 number and a maximum validity of 7 days.
 
